@@ -1,0 +1,5 @@
+{
+  "name": "TalentSync AI",
+  "description": "A multi-agent HR platform that automates resume screening, generates personalized interview questions, and provides market-aware candidate validation using Gemini 2.5.",
+  "requestFramePermissions": []
+}
